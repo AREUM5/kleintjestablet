@@ -1,5 +1,11 @@
 [
  {
+  "version": 62,
+  "date": "2026-12-21",
+  "file": "versions/kleintjes-v62.zip",
+  "notes": "Wifi standaard uit buiten het oudermenu"
+ },
+ {
   "version": 61,
   "date": "2026-12-21",
   "file": "versions/kleintjes-v61.zip",
