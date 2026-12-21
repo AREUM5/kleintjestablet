@@ -1,5 +1,11 @@
 [
  {
+  "version": 63,
+  "date": "2026-12-21",
+  "file": "versions/kleintjes-v63.zip",
+  "notes": "Stemtest onderaan in het oudermenu"
+ },
+ {
   "version": 62,
   "date": "2026-12-21",
   "file": "versions/kleintjes-v62.zip",
