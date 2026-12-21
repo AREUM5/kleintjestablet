@@ -1,5 +1,11 @@
 [
  {
+  "version": 64,
+  "date": "2026-12-21",
+  "file": "versions/kleintjes-v64.zip",
+  "notes": "Startscherm met Leerboom en Luisteren, muziekspeler met muziek uit de privé-opslag, Ouders-knop rechtsboven, Spelen-knop weg, oudermenu opgeschoond"
+ },
+ {
   "version": 63,
   "date": "2026-12-21",
   "file": "versions/kleintjes-v63.zip",
@@ -22,11 +28,5 @@
   "date": "2026-12-21",
   "file": "versions/kleintjes-v60.zip",
   "notes": "Stem via Web Audio (werkt ook in de voorbeeldweergave)"
- },
- {
-  "version": 59,
-  "date": "2026-12-21",
-  "file": "versions/kleintjes-v59.zip",
-  "notes": "Updates via het oudermenu; Doolhof 3 doolhoven per ronde"
  }
 ]
