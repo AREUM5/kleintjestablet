@@ -1,5 +1,11 @@
 [
  {
+  "version": 61,
+  "date": "2026-12-21",
+  "file": "versions/kleintjes-v61.zip",
+  "notes": "Wifi aan/uit in het oudermenu; wifi gaat vanzelf aan voor een update"
+ },
+ {
   "version": 60,
   "date": "2026-12-21",
   "file": "versions/kleintjes-v60.zip",
