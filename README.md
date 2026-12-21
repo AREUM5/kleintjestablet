@@ -2,7 +2,7 @@
 
 Offline versie van het leerspel voor de tablets (Fully Kiosk).
 
-- `kleintjes.zip`: de nieuwste versie (nu versie 64); bevat `kleintjes.html`
+- `kleintjes.zip`: de nieuwste versie (nu versie 65); bevat `kleintjes.html`
 - `versions/`: de laatste 5 versies als reservekopie
 - `versions.json`: lijst van de versies, nieuwste eerst
 
