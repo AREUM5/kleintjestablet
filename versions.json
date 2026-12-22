@@ -1,5 +1,11 @@
 [
  {
+  "version": 70,
+  "date": "2026-12-22",
+  "file": "versions/kleintjes-v70.zip",
+  "notes": "Luisterboeken: grotere knoppen in één rij die zijwaarts schuift; Muziek: vast raster van 7 breed; geel bolletje weg uit het boekje"
+ },
+ {
   "version": 69,
   "date": "2026-12-22",
   "file": "versions/kleintjes-v69.zip",
@@ -22,11 +28,5 @@
   "date": "2026-12-22",
   "file": "versions/kleintjes-v66.zip",
   "notes": "Verhalenboeken: een map met verhalen is één knop, met volgende en vorige en de naam van het verhaal; onthoudt waar je was"
- },
- {
-  "version": 65,
-  "date": "2026-12-21",
-  "file": "versions/kleintjes-v65.zip",
-  "notes": "Kleinere knoppen voor de liedjes, die over meerdere rijen doorlopen"
  }
 ]
