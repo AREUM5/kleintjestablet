@@ -1,5 +1,11 @@
 [
  {
+  "version": 66,
+  "date": "2026-12-22",
+  "file": "versions/kleintjes-v66.zip",
+  "notes": "Verhalenboeken: een map met verhalen is één knop, met volgende en vorige en de naam van het verhaal; onthoudt waar je was"
+ },
+ {
   "version": 65,
   "date": "2026-12-21",
   "file": "versions/kleintjes-v65.zip",
@@ -22,11 +28,5 @@
   "date": "2026-12-21",
   "file": "versions/kleintjes-v62.zip",
   "notes": "Wifi standaard uit buiten het oudermenu"
- },
- {
-  "version": 61,
-  "date": "2026-12-21",
-  "file": "versions/kleintjes-v61.zip",
-  "notes": "Wifi aan/uit in het oudermenu; wifi gaat vanzelf aan voor een update"
  }
 ]
