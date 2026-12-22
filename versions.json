@@ -1,5 +1,11 @@
 [
  {
+  "version": 71,
+  "date": "2026-12-22",
+  "file": "versions/kleintjes-v71.zip",
+  "notes": "Ouders-knop onzichtbaar (rechtsboven 1,5 seconde vasthouden werkt nog steeds)"
+ },
+ {
   "version": 70,
   "date": "2026-12-22",
   "file": "versions/kleintjes-v70.zip",
@@ -22,11 +28,5 @@
   "date": "2026-12-22",
   "file": "versions/kleintjes-v67.zip",
   "notes": "Derde knop Luisterboeken op het startscherm; Luisteren heet nu Muziek; GitHub-zin weg uit het oudermenu"
- },
- {
-  "version": 66,
-  "date": "2026-12-22",
-  "file": "versions/kleintjes-v66.zip",
-  "notes": "Verhalenboeken: een map met verhalen is één knop, met volgende en vorige en de naam van het verhaal; onthoudt waar je was"
  }
 ]
