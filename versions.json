@@ -1,5 +1,11 @@
 [
  {
+  "version": 67,
+  "date": "2026-12-22",
+  "file": "versions/kleintjes-v67.zip",
+  "notes": "Derde knop Luisterboeken op het startscherm; Luisteren heet nu Muziek; GitHub-zin weg uit het oudermenu"
+ },
+ {
   "version": 66,
   "date": "2026-12-22",
   "file": "versions/kleintjes-v66.zip",
@@ -22,11 +28,5 @@
   "date": "2026-12-21",
   "file": "versions/kleintjes-v63.zip",
   "notes": "Stemtest onderaan in het oudermenu"
- },
- {
-  "version": 62,
-  "date": "2026-12-21",
-  "file": "versions/kleintjes-v62.zip",
-  "notes": "Wifi standaard uit buiten het oudermenu"
  }
 ]
