@@ -1,5 +1,11 @@
 [
  {
+  "version": 72,
+  "date": "2026-12-22",
+  "file": "versions/kleintjes-v72.zip",
+  "notes": "Speeltijd: optie 10 seconden weg"
+ },
+ {
   "version": 71,
   "date": "2026-12-22",
   "file": "versions/kleintjes-v71.zip",
@@ -22,11 +28,5 @@
   "date": "2026-12-22",
   "file": "versions/kleintjes-v68.zip",
   "notes": "Liedjes gaan na afloop door naar het volgende; vorige en volgende gaan rond"
- },
- {
-  "version": 67,
-  "date": "2026-12-22",
-  "file": "versions/kleintjes-v67.zip",
-  "notes": "Derde knop Luisterboeken op het startscherm; Luisteren heet nu Muziek; GitHub-zin weg uit het oudermenu"
  }
 ]
