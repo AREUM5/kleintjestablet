@@ -1,5 +1,11 @@
 [
  {
+  "version": 73,
+  "date": "2026-12-22",
+  "file": "versions/kleintjes-v73.zip",
+  "notes": "Alle letters in de spelletjes in het lettertype Lexend (zoals het letterbord van school); updates verschijnen voortaan meteen"
+ },
+ {
   "version": 72,
   "date": "2026-12-22",
   "file": "versions/kleintjes-v72.zip",
@@ -22,11 +28,5 @@
   "date": "2026-12-22",
   "file": "versions/kleintjes-v69.zip",
   "notes": "Een nummer voor de bestandsnaam bepaalt weer de volgorde; Ms. Rachel achteraan"
- },
- {
-  "version": 68,
-  "date": "2026-12-22",
-  "file": "versions/kleintjes-v68.zip",
-  "notes": "Liedjes gaan na afloop door naar het volgende; vorige en volgende gaan rond"
  }
 ]
